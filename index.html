@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website and front-end development portfolio of Itejere Emmanuel.">
+  <title>Itejere Emmanuel | Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Itejere Emmanuel home">IE<span>.</span></a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation"
+      aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-label="Switch to light theme"
+      title="Switch theme">☀</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">PERSONAL WEBSITE & PORTFOLIO</p>
+        <h1>Hello, I'm <span>Itejere Emmanuel.</span></h1>
+        <h2>Aspiring Web Developer</h2>
+        <p class="hero-description">
+          I enjoy building websites with HTML, CSS and JavaScript. I am continually
+          developing my skills and looking for opportunities to learn, contribute
+          and grow as a software developer.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View my work</a>
+          <a class="button button-secondary" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="profilepic.jpg" alt="Portrait of Itejere Emmanuel">
+      </div>
+    </section>
+
+    <section class="section section-card" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2 class="section-title">About me</h2>
+      <p>
+        My name is Itejere Emmanuel. I am interested in web development
+        and enjoy turning ideas into structured, accessible and responsive web pages.
+        I have studied HTML, CSS, JavaScript and Bootstrap, and I am continuing to
+        strengthen my practical skills through learning and personal projects.
+      </p>
+      <p>
+        I value learning by building, solving problems and improving my understanding
+        of how websites work. My goal is to grow into a capable developer and gain
+        practical experience working with a development team.
+      </p>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I HAVE STUDIED</p>
+      <h2 class="section-title">Technical skills</h2>
+      <div class="skill-grid">
+        <article class="skill-card">
+          <h3>HTML</h3>
+          <p>Structuring web pages with elements, links, images, forms and semantic markup.</p>
+        </article>
+        <article class="skill-card">
+          <h3>CSS</h3>
+          <p>Styling layouts and interfaces, including Flexbox, Grid, responsive design and hover states.</p>
+        </article>
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Knowledge of JavaScript fundamentals, with the aility to write scripts and implement interactive features in web pages.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Bootstrap</h3>
+          <p>Using Bootstrap's layout system and components to build responsive interfaces.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Git & GitHub</h3>
+          <p>Working with repositories and publishing websites using GitHub Pages.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-card" id="projects">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h2 class="section-title">Projects</h2>
+      <article class="project-card">
+        <div>
+          <p class="project-label">PUBLISHED PROJECT</p>
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A personal website created to introduce my work and present my interest
+            in web development. Built with HTML and CSS and published using GitHub Pages.
+          </p>
+          <div class="project-links">
+            <a href="https://emmanuel6003.github.io/portfolio/" target="_blank" rel="noopener">View live website</a>
+            <a href="https://github.com/Emmanuel6003/portfolio" target="_blank" rel="noopener">View source code</a>
+          </div>
+        </div>
+      </article>
+      <p class="small-note">
+        This is my only published web project at present. I will add other projects
+        here as I complete and publish them.
+      </p>
+    </section>
+
+    <section class="section" id="education">
+      <p class="eyebrow">ACADEMIC BACKGROUND</p>
+      <h2 class="section-title">Education</h2>
+      <div class="education-item">
+        <h3>Delta State University</h3>
+        <p class="education-meta">JUPEB Programme · 2024</p>
+        <p>Studied through the JUPEB programme in preparation for further university studies.</p>
+      </div>
+      <div class="education-item">
+        <h3>Oyenusi Memorial Grammar School</h3>
+        <p class="education-meta">Completed 2019 · West African Senior School Certificate Examination (WASSCE/WAEC)</p>
+        <p>Secondary education, Ode-Irele, Ondo State.</p>
+      </div>
+    </section>
+
+    <section class="section section-card" id="gallery">
+      <p class="eyebrow">A FEW PHOTOGRAPHS</p>
+      <h2 class="section-title">Photo gallery</h2>
+      <p class="gallery-intro">A small collection of photographs. Please select any image to view it larger.</p>
+      <div class="gallery-grid">
+        <button class="gallery-item" type="button" data-full="images/gallery-1.jpg" aria-label="View gallery photograph 1">
+          <img src="profilepic.jpg" alt="Itejere Emmanuel or friend, photograph 1" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-full="images/gallery-2.jpg" aria-label="View gallery photograph 2">
+          <img src="pp.jpg" alt="Itejere Emmanuel or friend, photograph 2" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-full="images/gallery-3.jpg" aria-label="View gallery photograph 3">
+          <img src="picture1.jpg" alt="Itejere Emmanuel or friend, photograph 3" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-full="images/gallery-4.jpg" aria-label="View gallery photograph 4">
+          <img src="picture2.jpg" alt="Itejere Emmanuel or friend, photograph 4" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Contact me</h2>
+      <p>Thank you for visiting my website. You can reach me through email or connect with me on GitHub and LinkedIn.</p>
+      <div class="contact-links">
+        <a class="button button-primary" href="mailto:itejereemmanuel9@gmail.com">Email me</a>
+        <a href="https://github.com/Emmanuel6003" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/itejere-emmanuel-4a941830b/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="current-year"></span> Itejere Emmanuel. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Expanded photograph">
+    <button class="lightbox-close" type="button" aria-label="Close photograph">&times;</button>
+    <img class="lightbox-image" src="" alt="Expanded gallery photograph">
+  </div>
+</body>
+</html>
