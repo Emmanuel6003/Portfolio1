@@ -439,7 +439,7 @@ a {
 @media (max-width: 420px) {
   .section {
     width: min(100% - 28px, 1050px);
-    padding: 58px 0;
+    padding: 58px 5px;
   }
 
   .hero h1 {
